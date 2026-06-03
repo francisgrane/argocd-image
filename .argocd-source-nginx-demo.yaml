@@ -1,3 +1,3 @@
 kustomize:
   images:
-  - francisgrane/argo-image:v2
+  - francisgrane/argo-image:v3
